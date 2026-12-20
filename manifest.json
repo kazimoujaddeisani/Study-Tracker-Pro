@@ -1,13 +1,13 @@
 {
-  "name": "Study Tracker Pro 3.0",
-  "short_name": "StudyTracker",
-  "description": "Professional NTRCA Study Tracker",
+  "name": "Study Tracker Pro 4.0",
+  "short_name": "StudyTracker 4",
+  "description": "Study Tracker Pro 4.0 - Focus, progress and daily study insights",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#0f172a",
-  "theme_color": "#2563eb",
+  "background_color": "#080d1b",
+  "theme_color": "#172b55",
   "lang": "bn",
   "icons": [
     {
