@@ -226,3 +226,48 @@ footer{margin-top:55px}
 .v4-timer-panel>p{color:#93a6c4;font-size:13px}.v4-timer-actions{display:flex;justify-content:center;gap:9px;flex-wrap:wrap;margin-top:20px}
 .v4-quiet-btn{background:#1b2942!important;border-color:rgba(148,163,184,.18)!important;box-shadow:none!important;color:#c6d5ef!important}
 @media(max-width:650px){.v4-stat-grid{grid-template-columns:1fr}.v4-stat{padding:14px}.v4-section-heading{align-items:flex-start}.v4-goal-row{align-items:flex-start;flex-direction:column}.v4-goal-controls{width:100%}.v4-goal-controls input{flex:1}.v4-week-bars{gap:5px}.v4-day small{font-size:10px}.v4-timer-panel{padding:23px 12px}}
+
+
+/* 4.0 LIGHT MODE: clean bright surfaces when dark mode is off */
+body:not(.dark){color-scheme:light;--bg:#f3f6fc;--surface:#ffffff;--surface-2:#f8faff;--surface-3:#edf2fb;--line:rgba(40,60,100,.13);--text:#17233b;--muted:#66758f;--blue:#3568db;--violet:#7655c8;background:radial-gradient(ellipse at 12% 0%,rgba(69,104,210,.10),transparent 34%),radial-gradient(ellipse at 92% 12%,rgba(139,92,246,.08),transparent 30%),#f3f6fc;color:#17233b}
+body:not(.dark):before{opacity:.45;background-image:linear-gradient(rgba(75,95,130,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(75,95,130,.045) 1px,transparent 1px)}
+body:not(.dark) main>section,body:not(.dark) #loginBox{background:linear-gradient(145deg,#fff,#f8faff);border-color:rgba(40,60,100,.12);box-shadow:0 14px 38px rgba(35,55,95,.09);color:#17233b}
+body:not(.dark) main>section h2,body:not(.dark) .v4-goal-row h3,body:not(.dark) .v4-chart-title{color:#1b2a45}
+body:not(.dark) #loginBox h1{color:#17233b}
+body:not(.dark) #loginBox p{color:#66758f}
+body:not(.dark) input,body:not(.dark) textarea,body:not(.dark) #loginBox input{background:#fff;color:#17233b;border-color:#d8e0ee}
+body:not(.dark) input::placeholder,body:not(.dark) textarea::placeholder{color:#8793a8}
+body:not(.dark) .welcome-panel{background:linear-gradient(115deg,#e8efff,#f0edff)!important;border-color:#d7e1fb!important}
+body:not(.dark) .welcome-panel h2{color:#1d3159}
+body:not(.dark) .welcome-subtitle{color:#5e6f8e}
+body:not(.dark) .overview-chip{background:rgba(255,255,255,.75);border-color:#d7e1f2}
+body:not(.dark) .overview-chip strong{color:#3159a8}body:not(.dark) .overview-chip span{color:#657593}
+body:not(.dark) #currentUserName{color:#315fc1}
+body:not(.dark) .progress-bar{background:#e2e9f5;border-color:#d4deed}
+body:not(.dark) #progressText,body:not(.dark) #teamProgressSection>p{color:#5e6f8e}
+body:not(.dark) .team-user-card{background:linear-gradient(145deg,#fff,#f4f7fd);border-color:#dce4f1}
+body:not(.dark) .team-user-card.team-me{background:linear-gradient(145deg,#edf3ff,#f5f2ff);border-color:#aebfee}
+body:not(.dark) .team-user-top strong{color:#253653}body:not(.dark) .team-user-top span{color:#687994}body:not(.dark) .team-progress-track{background:#e1e8f3}
+body:not(.dark) .subject-card{background:linear-gradient(145deg,#fff,#f2f6fd);border-color:#dce4f1;box-shadow:0 8px 20px rgba(35,55,95,.07)}
+body:not(.dark) .subject-card h3{color:#243653}body:not(.dark) .subject-card p{color:#687994}
+body:not(.dark) .topic-section h2{color:#31528e}
+body:not(.dark) .topic-item{background:#fff;border-color:#e0e7f1;color:#263753}
+body:not(.dark) .topic-item:hover{background:#f4f7fd;border-color:#c8d6ee}
+body:not(.dark) .completed{color:#16834b}
+body:not(.dark) #planDay{color:#315da8}body:not(.dark) #planDate{color:#71809a}
+body:not(.dark) #planTasks label{background:#f6f8fc;border-color:#e0e7f1;color:#33435e}
+body:not(.dark) .routine-box label{color:#33435e}
+body:not(.dark) #planProgress,body:not(.dark) #streakText,body:not(.dark) #targetStatus,body:not(.dark) #countdown{color:#315da8}
+body:not(.dark) #bookmarkList{background:#f6f8fc;border-color:#e0e7f1;color:#33435e}
+body:not(.dark) footer{background:#e9eef7;border-color:#d9e1ed;color:#5e6f8e}
+body:not(.dark) footer p+p{color:#7b899e}
+body:not(.dark) .v4-stat{background:linear-gradient(145deg,#fff,#f3f6fc);border-color:#dce4f1}
+body:not(.dark) .v4-stat span{color:#657593}body:not(.dark) .v4-stat strong{color:#203657}body:not(.dark) .v4-stat small{color:#8290a6}
+body:not(.dark) .v4-goal-row p{color:#687994}body:not(.dark) .v4-goal-track{background:#e1e8f3}
+body:not(.dark) .v4-day b{color:#4c5f7e}body:not(.dark) .v4-day small{color:#75839a}body:not(.dark) .v4-bar-wrap{background:#e7edf7}
+body:not(.dark) .v4-focus{background:radial-gradient(circle at 50% 100%,rgba(75,117,226,.08),transparent 55%),linear-gradient(145deg,#fff,#f1f5fc)!important}
+body:not(.dark) .v4-timer-panel{background:radial-gradient(circle at 50% 0,rgba(107,128,255,.10),transparent 60%),#f7f9fe;border-color:#dce4f3}
+body:not(.dark) #v4TimerMode{color:#526b9b}body:not(.dark) #v4Timer{color:#203657;text-shadow:none}body:not(.dark) .v4-timer-panel>p{color:#687994}
+body:not(.dark) .v4-quiet-btn{background:#edf1f8!important;border-color:#d9e1ed!important;color:#40516e!important}
+body:not(.dark) .v4-live-pill{color:#16845c;background:#eafaf3;border-color:#c9efdc}
+body:not(.dark) .dark .mcq-option{background:#fff;color:#17233b}
