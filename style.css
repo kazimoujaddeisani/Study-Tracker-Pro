@@ -201,3 +201,28 @@ footer{margin-top:55px}
 /* Small alignment fixes for the new login and brand labels */
 .brand-copy{text-align:left}
 #loginBox>.login-eyebrow{display:inline-block!important;width:auto!important;height:auto!important;margin:0 auto 14px!important;padding:6px 11px!important;border-radius:99px!important;background:rgba(113,145,255,.12)!important;box-shadow:none!important}
+
+/* STUDY TRACKER PRO 4.0 - Executive dashboard finish */
+.v4-insights,.v4-focus{position:relative;overflow:hidden}
+.v4-section-heading{display:flex;align-items:center;justify-content:space-between;gap:15px;margin-bottom:20px}
+.v4-section-heading h2{margin:2px 0 3px!important;font-size:24px!important}
+.v4-section-heading p:not(.eyebrow){color:var(--muted);font-size:13px}
+.v4-stat-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}
+.v4-stat{padding:18px;border-radius:17px;background:linear-gradient(145deg,#1a2a47,#121d32);border:1px solid rgba(148,163,184,.14);display:flex;flex-direction:column;gap:5px}
+.v4-stat span{font-size:13px;color:#aebfda}.v4-stat strong{font:800 clamp(20px,3vw,27px) 'Inter','Hind Siliguri',sans-serif;color:#f5f7ff}.v4-stat small{font-size:11px;color:#8498b8}
+.v4-goal-row{display:flex;justify-content:space-between;align-items:center;gap:15px;margin:23px 0 10px}
+.v4-goal-row h3,.v4-chart-title{font-size:16px;margin:0 0 4px;color:#eaf0ff}.v4-goal-row p{font-size:13px;color:#9fb2d0}
+.v4-goal-controls{display:flex;gap:8px;align-items:center}.v4-goal-controls input{width:105px;padding:9px 10px}
+.v4-goal-track{height:11px;border-radius:99px;background:#263650;overflow:hidden}.v4-goal-track>div{height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,#50d7c4,#668cff,#aa8bff);transition:width .35s}
+.v4-hint{font-size:12px;color:#70e5aa;min-height:16px;margin-top:5px}
+.v4-chart-title{margin-top:22px}.v4-week-bars{height:145px;display:grid;grid-template-columns:repeat(7,1fr);gap:12px;align-items:end;padding:12px 8px 0;border-bottom:1px solid var(--line)}
+.v4-day{height:100%;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:5px;min-width:0}.v4-day b{font:600 10px 'Inter',sans-serif;color:#b7c7e5}.v4-day small{font-size:11px;color:#93a6c4}
+.v4-bar-wrap{height:85px;width:min(25px,75%);display:flex;align-items:flex-end;background:#1c2b43;border-radius:8px 8px 3px 3px;overflow:hidden}.v4-bar{width:100%;min-height:4px;border-radius:7px 7px 2px 2px;background:linear-gradient(0deg,#4f83ed,#9b8af8);box-shadow:0 0 14px rgba(104,139,255,.22)}
+.v4-focus{background:radial-gradient(circle at 50% 100%,rgba(75,117,226,.16),transparent 55%),linear-gradient(145deg,#151f36,#10192b)!important}
+.v4-live-pill{font:700 10px 'Inter',sans-serif;letter-spacing:1px;color:#6ee7b7;padding:7px 10px;border:1px solid rgba(110,231,183,.22);border-radius:99px;background:rgba(16,185,129,.08)}
+.v4-timer-panel{max-width:520px;margin:8px auto 0;text-align:center;padding:28px 20px;border-radius:23px;border:1px solid rgba(136,160,255,.2);background:radial-gradient(circle at 50% 0,rgba(107,128,255,.16),transparent 60%),rgba(8,15,29,.55)}
+#v4TimerMode{font:700 10px 'Inter',sans-serif;letter-spacing:3px;color:#a9bcf4}
+#v4Timer{font:800 clamp(54px,10vw,76px) 'Inter',sans-serif;letter-spacing:-4px;color:#f5f7ff;margin:5px 0;text-shadow:0 8px 35px rgba(109,140,255,.2);font-variant-numeric:tabular-nums}
+.v4-timer-panel>p{color:#93a6c4;font-size:13px}.v4-timer-actions{display:flex;justify-content:center;gap:9px;flex-wrap:wrap;margin-top:20px}
+.v4-quiet-btn{background:#1b2942!important;border-color:rgba(148,163,184,.18)!important;box-shadow:none!important;color:#c6d5ef!important}
+@media(max-width:650px){.v4-stat-grid{grid-template-columns:1fr}.v4-stat{padding:14px}.v4-section-heading{align-items:flex-start}.v4-goal-row{align-items:flex-start;flex-direction:column}.v4-goal-controls{width:100%}.v4-goal-controls input{flex:1}.v4-week-bars{gap:5px}.v4-day small{font-size:10px}.v4-timer-panel{padding:23px 12px}}
