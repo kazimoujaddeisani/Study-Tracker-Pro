@@ -146,3 +146,54 @@ footer p+p{font-size:13px;margin-top:5px;color:#6f819e}
   button{font-size:14px;padding:10px 13px}
 }
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important}}
+
+
+/* Premium refinement: branded header, calmer spacing and richer surfaces */
+.site-header{
+  position:relative;overflow:hidden;padding:34px 22px 30px;border-radius:0 0 34px 34px;
+  background:linear-gradient(115deg,#101d3a 0%,#243b70 52%,#493878 100%);
+  border:0;border-bottom:1px solid rgba(255,255,255,.13);box-shadow:0 22px 55px rgba(0,0,0,.28);
+}
+.site-header:before,.site-header:after{content:"";position:absolute;border:1px solid rgba(255,255,255,.09);border-radius:50%;pointer-events:none}
+.site-header:before{width:330px;height:330px;right:-70px;top:-210px}
+.site-header:after{width:230px;height:230px;right:110px;bottom:-190px}
+.header-inner{position:relative;z-index:1;width:min(1120px,100%);margin:auto;display:flex;align-items:center;gap:18px}
+.brand-mark{width:58px;height:58px;display:grid;place-items:center;flex:none;border-radius:19px;background:linear-gradient(145deg,#8bb5ff,#8b70e8);color:white;font-size:30px;box-shadow:0 12px 28px rgba(8,13,27,.28)}
+.brand-copy{flex:1}
+.brand-copy .eyebrow,.eyebrow{font:700 10px 'Inter','Hind Siliguri',sans-serif;letter-spacing:2px;color:#a9c2ff;margin-bottom:5px}
+.brand-copy h1{font:800 clamp(24px,4vw,35px) 'Inter','Hind Siliguri',sans-serif;letter-spacing:-1px;margin:0 0 5px}
+.brand-copy h1 span{color:#a9a0ff}
+.brand-copy>p:last-child{color:#d0dcf5;font-size:14px;margin:0}
+.header-pill{padding:8px 12px;border:1px solid rgba(255,255,255,.2);border-radius:12px;background:rgba(255,255,255,.08);font:800 14px 'Inter',sans-serif;color:#fff}
+.header-pill span{display:block;font-size:8px;letter-spacing:1.4px;color:#c2cbed}
+#loginBox{position:relative;z-index:2;margin:42px auto 30px!important;padding:34px!important;border:1px solid rgba(143,169,255,.22)!important;background:linear-gradient(145deg,#172642,#101a2d)!important;box-shadow:0 24px 70px rgba(0,0,0,.35)!important}
+.login-eyebrow{display:inline-block;margin:0 auto 14px;padding:6px 11px;border-radius:99px;background:rgba(113,145,255,.12);color:#a9c2ff;font:700 9px 'Inter',sans-serif;letter-spacing:1.8px}
+#loginBox>div:not(.login-eyebrow){margin-top:3px}
+#loginBox>p{color:#9aabc5}
+.welcome-panel{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:155px;background:radial-gradient(circle at 90% 10%,rgba(143,119,255,.25),transparent 35%),linear-gradient(115deg,#1a3158,#25234b)!important;border-color:rgba(145,166,255,.25)!important}
+.welcome-panel h2{font-size:clamp(20px,3vw,27px)!important;margin:4px 0 7px!important}
+.welcome-subtitle{color:#b7c7e5;max-width:620px;font-size:14px}
+.overview-chip{min-width:104px;min-height:104px;display:flex;flex-direction:column;align-items:center;justify-content:center;border-radius:24px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);box-shadow:inset 0 1px 0 rgba(255,255,255,.08)}
+.overview-chip strong{font:800 30px 'Inter',sans-serif;color:#fff}
+.overview-chip span{font-size:12px;color:#c2d0ed}
+main>section{transition:border-color .2s,transform .2s}
+main>section:hover{border-color:rgba(133,158,255,.24)}
+main>section h2{display:flex;align-items:center;gap:9px}
+#appContent>section:first-of-type:not(.welcome-panel){position:relative;overflow:hidden}
+#appContent>section:first-of-type:not(.welcome-panel):after{content:"";position:absolute;width:170px;height:170px;border-radius:50%;right:-80px;top:-100px;background:rgba(145,164,255,.09);pointer-events:none}
+#teamProgressSection>p{color:var(--muted);margin-top:-7px;margin-bottom:15px}
+#dailyTarget{max-width:300px;margin:0 8px 10px 0}
+#noteInput{min-height:145px}
+footer{margin-top:55px}
+@media(max-width:600px){
+ .site-header{padding:25px 17px 23px;border-radius:0 0 24px 24px}
+ .header-inner{gap:12px;align-items:flex-start}
+ .brand-mark{width:47px;height:47px;border-radius:15px;font-size:24px}
+ .brand-copy h1{font-size:23px}
+ .brand-copy>p:last-child{font-size:12px;line-height:1.5}
+ .header-pill{font-size:12px;padding:6px 9px}
+ #loginBox{margin:28px auto 22px!important;padding:27px 21px!important}
+ .welcome-panel{align-items:flex-start;flex-direction:column;min-height:0}
+ .overview-chip{min-height:76px;min-width:100%;flex-direction:row;gap:10px;border-radius:16px}
+ .overview-chip strong{font-size:25px}
+}
