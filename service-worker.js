@@ -1,10 +1,11 @@
-const CACHE_NAME = "study-tracker-v5";
+const CACHE_NAME = "study-tracker-v6";
 
 const urlsToCache = [
   "./",
   "./index.html",
   "./style.css",
   "./script.js",
+  "./app-v4.js",
   "./firebase-team.js",
   "./subject.js",
   "./manifest.json",
