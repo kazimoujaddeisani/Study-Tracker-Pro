@@ -271,3 +271,45 @@ body:not(.dark) #v4TimerMode{color:#526b9b}body:not(.dark) #v4Timer{color:#20365
 body:not(.dark) .v4-quiet-btn{background:#edf1f8!important;border-color:#d9e1ed!important;color:#40516e!important}
 body:not(.dark) .v4-live-pill{color:#16845c;background:#eafaf3;border-color:#c9efdc}
 body:not(.dark) .dark .mcq-option{background:#fff;color:#17233b}
+
+
+/* Theme switch fix v4.1: explicit light/dark palettes */
+body.light,body:not(.dark){
+ color-scheme:light!important;
+ background:#f3f6fc!important;
+ color:#17233b!important;
+}
+body.light main>section,body:not(.dark) main>section,
+body.light #loginBox,body:not(.dark) #loginBox{
+ background:#ffffff!important;
+ color:#17233b!important;
+ border-color:#dce4f1!important;
+ box-shadow:0 14px 38px rgba(35,55,95,.09)!important;
+}
+body.light main>section h2,body:not(.dark) main>section h2,
+body.light .v4-goal-row h3,body:not(.dark) .v4-goal-row h3,
+body.light .v4-chart-title,body:not(.dark) .v4-chart-title{color:#1b2a45!important}
+body.light .v4-stat,body:not(.dark) .v4-stat,
+body.light .team-user-card,body:not(.dark) .team-user-card,
+body.light .subject-card,body:not(.dark) .subject-card,
+body.light .topic-item,body:not(.dark) .topic-item{
+ background:#f7f9fd!important;color:#263753!important;border-color:#dce4f1!important;
+}
+body.light .v4-stat strong,body:not(.dark) .v4-stat strong,
+body.light .subject-card h3,body:not(.dark) .subject-card h3,
+body.light .team-user-top strong,body:not(.dark) .team-user-top strong{color:#203657!important}
+body.light .v4-stat span,body:not(.dark) .v4-stat span,
+body.light .v4-stat small,body:not(.dark) .v4-stat small,
+body.light .v4-goal-row p,body:not(.dark) .v4-goal-row p,
+body.light .v4-day b,body:not(.dark) .v4-day b,
+body.light .v4-day small,body:not(.dark) .v4-day small{color:#66758f!important}
+body.light input,body.light textarea,body:not(.dark) input,body:not(.dark) textarea{
+ background:#fff!important;color:#17233b!important;border-color:#d8e0ee!important;
+}
+body.light #loginBox,body:not(.dark) #loginBox{background:#fff!important}
+body.light #loginBox h1,body:not(.dark) #loginBox h1{color:#17233b!important}
+body.light .v4-focus,body:not(.dark) .v4-focus{background:#f8faff!important}
+body.light .v4-timer-panel,body:not(.dark) .v4-timer-panel{background:#f1f5fc!important}
+body.light #v4Timer,body:not(.dark) #v4Timer{color:#203657!important;text-shadow:none!important}
+body.light footer,body:not(.dark) footer{background:#e9eef7!important;color:#5e6f8e!important}
+body.dark{color-scheme:dark!important;background:#080d1b!important;color:#edf3ff!important}
