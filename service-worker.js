@@ -1,4 +1,4 @@
-const CACHE_NAME = "study-tracker-v6";
+const CACHE_NAME = "study-tracker-v7";
 
 const urlsToCache = [
   "./",
