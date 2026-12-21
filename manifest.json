@@ -1,7 +1,7 @@
 {
-  "name": "Study Tracker Pro 4.0",
-  "short_name": "StudyTracker 4",
-  "description": "Study Tracker Pro 4.0 - Focus, progress and daily study insights",
+  "name": "Study Tracker Pro 5.0",
+  "short_name": "StudyTracker 5",
+  "description": "Study Tracker Pro 5.0 - Analytics, calendar, achievements and exam planning",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
