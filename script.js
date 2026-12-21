@@ -28,8 +28,20 @@ function saveTarget(){const value=document.getElementById("dailyTarget")?.value|
 function updateTarget(){const target=localStorage.getItem("dailyTarget")||0,box=document.getElementById("targetStatus");if(box)box.innerHTML="🎯 আজকের Target: "+target+" Topic";}
 function saveNote(){const note=document.getElementById("noteInput")?.value||"";localStorage.setItem("studyNote",note);const status=document.getElementById("noteStatus");if(status)status.innerHTML="✅ Note Saved";}
 function loadNote(){const note=localStorage.getItem("studyNote"),box=document.getElementById("noteInput");if(note&&box)box.value=note;}
-function toggleDarkMode(){document.body.classList.toggle("dark");localStorage.setItem("darkMode",document.body.classList.contains("dark"));}
-function loadDarkMode(){if(localStorage.getItem("darkMode")==="true")document.body.classList.add("dark");}
+function applyTheme(isDark){
+ const body=document.body;
+ body.classList.toggle("dark",isDark);
+ body.classList.toggle("light",!isDark);
+ body.dataset.theme=isDark?"dark":"light";
+ localStorage.setItem("darkMode",String(isDark));
+ const button=[...document.querySelectorAll("button")].find(b=>/Dark Mode|Light Mode|মোড/.test(b.textContent));
+ if(button)button.textContent=isDark?"☀️ Light Mode":"🌙 Dark Mode";
+}
+function toggleDarkMode(){applyTheme(!document.body.classList.contains("dark"));}
+function loadDarkMode(){
+ const saved=localStorage.getItem("darkMode");
+ applyTheme(saved==="true");
+}
 function addBookmark(subject,index){const id=subject+"-"+index;if(!bookmarks.includes(id)){bookmarks.push(id);localStorage.setItem("bookmarks",JSON.stringify(bookmarks));}showBookmarks();}
 function showBookmarks(){const box=document.getElementById("bookmarkList");if(!box)return;if(!bookmarks.length){box.innerHTML="No Bookmark Added";return;}box.innerHTML="";bookmarks.forEach(item=>{const div=document.createElement("div");div.className="topic-item";div.innerHTML="⭐ "+item;box.appendChild(div);});}
 
