@@ -313,3 +313,37 @@ body.light .v4-timer-panel,body:not(.dark) .v4-timer-panel{background:#f1f5fc!im
 body.light #v4Timer,body:not(.dark) #v4Timer{color:#203657!important;text-shadow:none!important}
 body.light footer,body:not(.dark) footer{background:#e9eef7!important;color:#5e6f8e!important}
 body.dark{color-scheme:dark!important;background:#080d1b!important;color:#edf3ff!important}
+
+
+/* Study Tracker Pro 5.0 premium modules */
+.stp5-panel{position:relative;overflow:hidden}
+.stp5-heading{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:18px}
+.stp5-heading h2{margin:3px 0!important;font-size:23px!important}
+.stp5-heading p:not(.eyebrow),.stp5-muted{color:var(--muted);font-size:13px}
+.stp5-metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:16px 0 24px}
+.stp5-metrics>div{padding:17px;border:1px solid var(--line);border-radius:16px;background:linear-gradient(145deg,var(--surface-2),var(--surface));display:flex;flex-direction:column;gap:6px}
+.stp5-metrics small{color:var(--muted)}.stp5-metrics strong{font:800 clamp(18px,2.5vw,25px) Inter,'Hind Siliguri',sans-serif;color:var(--text)}
+.stp5-panel h3{font-size:15px;margin:15px 0 10px}
+.stp5-chart{height:155px;display:grid;grid-template-columns:repeat(7,1fr);gap:12px;align-items:end;border-bottom:1px solid var(--line);padding:8px}
+.stp5-chart-col{height:100%;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:5px}
+.stp5-chart-col b{font:600 11px Inter,sans-serif;color:var(--muted)}.stp5-chart-col small{font-size:11px;color:var(--muted)}
+.stp5-chart-track{height:105px;width:min(30px,80%);border-radius:9px 9px 3px 3px;background:var(--surface-3);display:flex;align-items:flex-end;overflow:hidden}
+.stp5-chart-track i{display:block;width:100%;border-radius:8px 8px 2px 2px;background:linear-gradient(0deg,#4776ed,#a78bfa)}
+.stp5-month-actions{display:flex;gap:6px}.stp5-calendar{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;margin:12px 0}
+.stp5-weekday{text-align:center;color:var(--muted);font-size:11px;padding:6px 0}
+.stp5-empty{min-height:38px}.stp5-date{position:relative;min-height:42px;padding:5px;background:var(--surface-2);color:var(--text);border:1px solid var(--line);box-shadow:none}
+.stp5-date.has-study{border-color:rgba(74,222,128,.5);background:rgba(34,197,94,.12)}.stp5-date i{position:absolute;bottom:4px;left:calc(50% - 3px);width:6px;height:6px;border-radius:50%;background:#22c55e}
+.stp5-date.is-today{outline:2px solid #668cff;outline-offset:1px}
+.stp5-badges{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.stp5-badge{padding:15px;border:1px solid var(--line);border-radius:15px;background:var(--surface-2);display:flex;flex-direction:column;gap:4px}
+.stp5-badge>span{font-size:25px}.stp5-badge strong{font-size:14px}.stp5-badge small,.stp5-badge em{font-size:11px;color:var(--muted);font-style:normal}.stp5-badge.earned{border-color:rgba(34,197,94,.45);background:rgba(34,197,94,.08)}.stp5-badge.locked{opacity:.62}
+.stp5-form-row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.stp5-form-row input,.stp5-form-row select{flex:1;min-width:130px}
+.stp5-list{display:grid;gap:8px;margin-top:14px}.stp5-list-row{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 14px;border-radius:12px;background:var(--surface-2);border:1px solid var(--line)}
+.stp5-list-row>div{display:flex;flex-direction:column;gap:2px}.stp5-list-row small{font-size:12px;color:var(--muted)}
+.stp5-remove{padding:5px 10px;background:transparent;color:var(--muted);box-shadow:none;border-color:var(--line)}
+.stp5-rank-row{display:grid;grid-template-columns:1fr auto;gap:8px;padding:11px 0;border-bottom:1px solid var(--line);font-size:13px}
+.stp5-rank-row>span{color:var(--muted)}.stp5-rank-row>div{grid-column:1/-1;height:7px;background:var(--surface-3);border-radius:99px;overflow:hidden}.stp5-rank-row i{display:block;height:100%;background:linear-gradient(90deg,#50d7c4,#668cff,#aa8bff);border-radius:99px}
+body.light .stp5-metrics>div,body:not(.dark) .stp5-metrics>div,body.light .stp5-badge,body:not(.dark) .stp5-badge,body.light .stp5-list-row,body:not(.dark) .stp5-list-row{background:#f7f9fd;color:#203657;border-color:#dce4f1}
+body.light .stp5-metrics strong,body:not(.dark) .stp5-metrics strong,body.light .stp5-badge strong,body:not(.dark) .stp5-badge strong{color:#203657}
+body.light .stp5-date,body:not(.dark) .stp5-date{background:#f5f7fc;color:#243653;border-color:#dce4f1}
+@media(max-width:680px){.stp5-metrics{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.stp5-metrics>div{padding:13px}.stp5-badges{grid-template-columns:repeat(2,minmax(0,1fr))}.stp5-heading{align-items:flex-start}.stp5-calendar{gap:3px}.stp5-date{min-height:36px;padding:3px}.stp5-form-row{align-items:stretch}.stp5-form-row button{flex:1}.stp5-chart{gap:5px}}
